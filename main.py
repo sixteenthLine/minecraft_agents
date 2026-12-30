@@ -91,3 +91,4 @@ def run_agent():
     print("Chest:", chest.blocks)
 
 run_agent()
+run_agent()
